@@ -15,6 +15,15 @@ mkdocs snippet plugin — edit `CHANGELOG.md` at the repo root.
 
 ## [Unreleased]
 
+### Added
+
+- `HydraDBGraphStore` backs the materialized graph projection with HydraDB
+  over Bolt. Install with `pip install 'activegraph[hydradb]'`. Connection
+  settings come from constructor arguments or `HYDRADB_URI`,
+  `HYDRADB_TOKEN`, and `HYDRADB_GRAPH`. The event log stores are unchanged.
+  Query hooks use the `GraphStore` Python defaults so behavior matches the
+  in-memory store on HydraDB's Cypher subset.
+
 ## [1.13.0] — Unreleased
 
 Load and fork now fail closed on run identity and on a non-empty

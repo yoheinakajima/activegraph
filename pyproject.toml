@@ -46,6 +46,9 @@ postgres = ["psycopg[binary]>=3.1,<4"]
 # out of [all]/[dev] so opting in is explicit.
 falkordb = ["falkordb>=1.0"]
 falkordb-embedded = ["falkordblite>=0.10"]
+# HydraDBGraphStore talks Bolt through the official Neo4j driver. Kept out
+# of [all]/[dev] so opting in is explicit, the same as falkordb.
+hydradb = ["neo4j>=5,<6"]
 prometheus = ["prometheus_client>=0.20"]
 opentelemetry = ["opentelemetry-api>=1.25", "opentelemetry-sdk>=1.25"]
 all = [
@@ -223,6 +226,7 @@ files = [
     "activegraph/store/base.py",
     "activegraph/store/errors.py",
     "activegraph/store/falkordb.py",
+    "activegraph/store/hydradb.py",
     "activegraph/store/memory.py",
     "activegraph/store/serde.py",
     "activegraph/store/sqlite.py",
@@ -284,6 +288,7 @@ module = [
     "activegraph.store.base",
     "activegraph.store.errors",
     "activegraph.store.falkordb",
+    "activegraph.store.hydradb",
     "activegraph.store.memory",
     "activegraph.store.serde",
     "activegraph.store.sqlite",
