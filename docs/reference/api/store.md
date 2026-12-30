@@ -19,6 +19,12 @@ The materialized graph projection (objects, relations, patches) lives
 behind a `GraphStore`, distinct from the durable `EventStore` above. See
 the [Using the FalkorDB graph store](../../guides/using-falkordb.md) guide.
 
+`HydraDBGraphStore` is a second external backend. It keeps the same
+projection in HydraDB over Bolt (`pip install 'activegraph[hydradb]'`).
+Connection settings come from `uri` / `token` / `graph`, or from
+`HYDRADB_URI`, `HYDRADB_TOKEN`, and `HYDRADB_GRAPH`. The event log is
+unchanged.
+
 ::: activegraph.GraphStore
 
 ::: activegraph.ObjectQuery
@@ -28,6 +34,8 @@ the [Using the FalkorDB graph store](../../guides/using-falkordb.md) guide.
 ::: activegraph.InMemoryGraphStore
 
 ::: activegraph.FalkorDBGraphStore
+
+::: activegraph.HydraDBGraphStore
 
 ## URL parsing + helpers
 

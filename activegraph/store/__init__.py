@@ -27,6 +27,7 @@ from activegraph.store.errors import (
     SchemaVersionMismatch,
 )
 from activegraph.store.falkordb import FalkorDBGraphStore
+from activegraph.store.hydradb import HydraDBGraphStore
 from activegraph.store.memory import InMemoryEventStore
 from activegraph.store.serde import NonSerializableEventError
 from activegraph.store.sqlite import SQLiteEventStore
@@ -40,6 +41,7 @@ __all__ = [
     "EventStore",
     "FalkorDBGraphStore",
     "GraphStore",
+    "HydraDBGraphStore",
     "InMemoryEventStore",
     "InMemoryGraphStore",
     "InvalidStoreURL",
